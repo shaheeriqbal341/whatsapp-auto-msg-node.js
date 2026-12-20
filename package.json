@@ -1,0 +1,22 @@
+{
+  "name": "allied-tajar-server",
+  "version": "1.0.0",
+  "description": "Allied Tajar Payment & WhatsApp Automation Backend",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.2.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5",
+    "pino": "^8.16.2",
+    "pino-pretty": "^10.2.3",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
